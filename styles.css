@@ -103,7 +103,7 @@ header a {
     align-items: flex-end;
     gap: 16px;
 }
-/* TODO: 48px is a magic number — replace with structural alignment so Forgot Password stays under the password field at any screen size */
+/* TODO: 48px is magic number for now — replace with structural alignment so Forgot Password stays under the password field at any screen size */
 .login-secondary{
     display: flex;
     gap: 48px;

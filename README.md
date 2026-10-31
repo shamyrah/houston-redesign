@@ -12,11 +12,11 @@ This is a portfolio case study and work-in-progress redesign targeting the acces
 
 ## Goals
 
-- Achieve WCAG 2.1 AA compliance across all core pages
+- Achieve WCAG 2.1 AA compliance across landing page
 - Rebuild with semantic, accessible HTML from the ground up
 - Establish a consistent, brand-aligned design system using CSS custom properties
 - Demonstrate accessible component states (normal, focus, error) across interactive elements
-- Serve as a primary front-end portfolio case study targeting digital accessibility roles
+- Serve as a portfolio case study targeting digital accessibility, web-design roles
 
 ---
 
@@ -53,7 +53,7 @@ This is a portfolio case study and work-in-progress redesign targeting the acces
 
 ## Background
 
-This project was built by Shamyra Henderson, a Special Education Case Manager and Dyslexia Interventionist transitioning into front-end web development with a focus on digital accessibility. Her background in  working with students with disabilities, special education compliance (IEP/504 compliance), and assistive technology informs her approach to building for inclusion.
+This project was built by Shamyra Henderson, a Special Education Case Manager and Dyslexia Interventionist transitioning into web-desing with a focus on digital accessibility and user experience. Her background in  working with students with disabilities, special education compliance (IEP/504 compliance), and assistive technology informs her approach to building for inclusion.
 
 She is currently pursuing CPACC (Certified Professional in Accessibility Core Competencies) certification.
 
