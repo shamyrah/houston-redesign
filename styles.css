@@ -198,12 +198,6 @@ address a{
     text-decoration: underline;
 }
 
-footer a:focus{
-    outline: 3px solid var(--color-gold-light);
-    outline-offset: 2px;
-   
-}
-
 #service-banner{
     display: flex;
     flex-direction: row;
@@ -232,6 +226,20 @@ footer a:focus{
 
 .skip-link:focus{
     position: absolute;
-    top:auto;
-    left:auto;
+    top:0;
+    left:0;
+    width: auto;
+    height: auto;
+    clip: auto;
+    margin: 0;
+    padding: .5em;
+    background-color: var(--color-blue-base);
+    color: var(--color-white);
+    z-index: 2;
+}
+
+header a:focus, footer a:focus{
+    outline: 3px solid var(--color-gold-light);
+    outline-offset: 2px;
+   
 }
