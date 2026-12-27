@@ -1,7 +1,9 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box;  
+    box-sizing: border-box; 
+    font-family: inherit; 
+    font-size: inherit;
 }
 :root {
    --color-blue-base: hsl(211, 42%, 35%);
@@ -18,22 +20,29 @@
    --color-red-dark: hsl(0, 100%, 22%);
    --color-white: hsl(0, 0%, 100%);
 
-   --font-family: "Inter", sans-serif;
+   --font-body: "Inter", sans-serif;
+   --font-heading: "Libre Franklin", sans-serif;
 
-   --font-size-h1: 2rem;
+   --font-size-h1: 3rem;
    --font-size-h2: 1.5rem;
    --font-size-h3: 1.125rem;
    --font-size-body: 1rem;
+}
 
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
 }
 
 body{
     color: var(--color-gray-dark);
-    font-family: var(--font-family);
+    font-family: var(--font-body);
     font-size: var(--font-size-body);
     background-color: var(--color-gray-light);
 }
 
+main{
+    background-color: var(--color-white);
+}
 
 header {
     display: flex;
@@ -50,21 +59,55 @@ header a {
 }
 
 #hero {
-    background-color: var(--color-white);
-    padding: 3em 2em;
+    background-color: var(--color-blue-light);
+    padding: 5em 3em;
     width: 100%;
+    display: flex;
+    gap: 2em;
+    align-items: center;
+    border-radius: 0 0 50% 50%/0 0 40px 40px;
+  
+}
+
+.hero-description{
+    flex: 1;
+}
+
+#hero img{
+    flex: 1;
+    object-position: top;
+    object-fit: cover;
+    min-width: 0;
+    aspect-ratio: 16/9;
 }
 
 #hero h1 {
     font-size: var(--font-size-h1);
+    line-height: 1.1;
+    margin-bottom: 1.5em;
 }
 
 #hero h2 {
     font-size: var(--font-size-h2);
+    color: var(--color-gray-base);
+    margin-bottom: 1em;
+}
+
+#hero p{
+    margin-bottom: 1em;
+}
+
+.hero-description a{
+    display: inline-block;
+    background: var(--color-blue-base); 
+    color: var(--color-white);  
+    padding: 1rem;
+    border-radius: 8px;
+    text-decoration: none;
 }
 
 .service-card {
-    background-color: var(--color-white);
+    background-color: var(--color-gray-light);
     padding: 24px;
     border-radius: 8px;
     flex: 1;
@@ -77,7 +120,7 @@ header a {
 }
 
 #login {
-    background-color: var(--color-blue-light);
+    background-color: var(--color-white);
     padding: 2em;
 }
 
@@ -128,7 +171,7 @@ header a {
 #login button[type="submit"] {
     background-color: var(--color-blue-base);
     color: var(--color-white);
-    padding: 12px 24px;
+    padding: 1rem;
     border-radius: 8px;
     width: 140px;
     border: none;
