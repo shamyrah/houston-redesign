@@ -26,12 +26,31 @@
    --font-size-h1: 3rem;
    --font-size-h2: 2rem;
    --font-size-h3: 1.5rem;
+   --font-size-h4: 1.25rem;
    --font-size-body: 1rem;
 }
 
 h1, h2, h3, h4 {
     font-family: var(--font-heading);
 }
+
+h1{
+    font-size: var(--font-size-h1);
+}
+
+h2{
+    font-size: var(--font-size-h2);
+}
+
+h3{
+    font-size: var(--font-size-h3);
+}
+
+
+h4{
+    font-size: var(--font-size-h4);
+}
+
 
 body{
     color: var(--color-gray-dark);
@@ -58,6 +77,12 @@ header a {
     text-decoration: none;
 }
 
+header a:hover, footer a:hover {
+    color: var(--color-white);
+    text-decoration: underline;
+}
+
+
 #hero {
     background-color: var(--color-blue-light);
     padding: 5em 3em;
@@ -78,13 +103,7 @@ header a {
     object-position: top;
     object-fit: cover;
     min-width: 0;
-    aspect-ratio: 16/9;
-}
-
-#hero h1 {
-    font-size: var(--font-size-h1);
-    line-height: 1.1;
-    margin-bottom: .5em;
+    aspect-ratio: 4/3;
 }
 
 #hero .tagline {
@@ -107,6 +126,9 @@ header a {
     text-decoration: none;
 }
 
+.hero-description a:hover{
+    background-color: var(--color-blue-dark);
+}
 .service-card {
     background-color: var(--color-gray-light);
     padding: 24px;
@@ -180,6 +202,10 @@ header a {
 
 }
 
+#login button:hover{
+    background-color: var(--color-blue-dark);
+}
+
 #login input:focus{
     border: 1.5px solid var(--color-blue-base);
     outline: 3px solid var(--color-blue-base);
@@ -196,6 +222,7 @@ header a {
 header nav a{
     margin-left: 24px;
 }
+
 
 #online-utility-services{
     display: flex;
@@ -227,7 +254,7 @@ footer{
     background-color: var(--color-blue-dark);
     padding: 48px;
     color: var(--color-white);
-    margin-bottom: 4em;
+   
 }
 
 footer a{
@@ -291,20 +318,25 @@ header a:focus, footer a:focus{
    
 }
 
-.login-secondary a:focus, .login-row button:focus {
+.login-secondary a{
+    color: var(--color-blue-dark);
+   
+}
+
+.login-secondary a:hover{
+    text-decoration: underline 3px;
+}
+
+.login-secondary a:focus,  .login-row button:focus {
   outline: 3px solid var(--color-blue-dark);
   outline-offset: 2px;  
 }
-
 
 #how-it-works{
     background-color: var(--color-blue-light);
     padding: 2em;
 }
 
-#how-it-works h3{
-    margin-bottom: 2em;
-}
 
 .how-row{
     display: flex;
