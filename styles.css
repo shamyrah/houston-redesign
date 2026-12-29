@@ -225,13 +225,18 @@ header nav a{
 
 
 #online-utility-services{
-    display: flex;
     padding: 2em;
-    gap: 24px;
-  
-
+   
 }
 
+#online-utility-services h2{
+    margin-bottom: 1em;
+}
+
+.service-cards{
+    display: flex;
+    gap: 24px;
+}
 #login fieldset #remember{
     display: flex;
     flex-direction: row;
@@ -338,6 +343,9 @@ header a:focus, footer a:focus{
     padding: 2em;
 }
 
+#how-it-works h2{
+    margin-bottom: 1.5em;
+}
 
 .how-row{
     display: flex;
@@ -363,7 +371,7 @@ header a:focus, footer a:focus{
         align-items: flex-start;
     }
     
-     #online-utility-services{
+     .service-cards{
         flex-direction: column;
     }
 
