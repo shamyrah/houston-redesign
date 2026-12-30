@@ -63,6 +63,10 @@ main{
     background-color: var(--color-white);
 }
 
+.container{
+    margin: 0 auto;
+    max-width: 1200px;
+}
 header {
     display: flex;
     justify-content: space-between;
@@ -130,8 +134,10 @@ header a:hover, footer a:hover {
     background-color: var(--color-blue-dark);
 }
 .service-card {
+    display: flex;
+    flex-direction: column;
     background-color: var(--color-gray-light);
-    padding: 24px;
+    padding: 2em;
     border-radius: 8px;
     flex: 1;
     gap: 24px;
@@ -141,6 +147,8 @@ header a:hover, footer a:hover {
 .service-card.primary {
     background-color: var(--color-blue-light);
 }
+
+
 
 #login {
     background-color: var(--color-gold-light);
@@ -229,17 +237,30 @@ header nav a{
 #online-utility-services{
     padding: 2em;
    
+   
 }
 
 #online-utility-services h2{
     margin-bottom: 1em;
+    text-align: left;
+}
+
+#online-utility-services a{
+    display: block;
+    background: var(--color-blue-base); 
+    color: var(--color-white);  
+    padding: 1rem;
+    border-radius: 8px;
+    text-decoration: none;
     text-align: center;
+    width: 100%;
 }
 
 .service-cards{
     display: flex;
     gap: 24px;
 }
+
 #login fieldset #remember{
     display: flex;
     flex-direction: row;
