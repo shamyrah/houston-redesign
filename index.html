@@ -27,6 +27,35 @@
       </nav>
     </header>
 
+    <section id="login">
+      <form action="login" method="post">
+        <fieldset>
+          <legend>Sign In to Your Account</legend>
+        <div class="login-row">
+          <div class="field-group"> 
+              <label for="account-number">Account Number:</label>
+              <input type="text" id="account-number" name="account-number" placeholder="0123456" autocomplete="username" required/>
+          </div>
+          <div class="field-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required/>
+          </div>
+          <button type="submit">Sign In</button>
+        </div>
+
+        <div class="login-secondary">
+            <div id="remember">
+              <input type="checkbox" id="remember-me" name="remember-me"/>
+              <label for="remember-me">Remember Me</label></div>
+
+              <a href="#" target="_self">Forgot Password?</a>     
+        </div>
+
+        </fieldset> 
+      </form>
+      </section>
+
+
     <main id="main-content">
       <section id="hero">
         <div class="hero-description">
@@ -38,6 +67,8 @@
         </div>
         <img src="images/houston2.png" alt=""/>
       </section>
+
+      
 
       
       <section id="online-utility-services">
@@ -66,37 +97,9 @@
         </div>
       </section>
       
-      <section id="login">
-      <form action="login" method="post">
-        <fieldset>
-          <legend>Sign In to Your Account</legend>
-        <div class="login-row">
-          <div class="field-group"> 
-              <label for="account-number">Account Number:</label>
-              <input type="text" id="account-number" name="account-number" placeholder="0123456" autocomplete="username" required/>
-          </div>
-          <div class="field-group">
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required/>
-          </div>
-          <button type="submit">Sign In</button>
-        </div>
-
-        <div class="login-secondary">
-            <div id="remember">
-              <input type="checkbox" id="remember-me" name="remember-me"/>
-              <label for="remember-me">Remember Me</label></div>
-
-              <a href="#" target="_self">Forgot Password?</a>     
-        </div>
-
-        </fieldset> 
-      </form>
-      </section>
-
+      
       <section id="how-it-works">
         <h2>How Paying Your Water Bill Online Works</h2>
-        <div class="how-row">
           <div class="steps">
             <div class="step">
               <h3>Step 1: Create or Sign In</h3>
@@ -112,14 +115,6 @@
               <h3>Step 3: Confirm and Submit</h3>
               <p>Review your information and submit your request securely.</p>
             </div>
-          </div>
-          <iframe
-              src="https://www.youtube.com/embed/ojjDD8VqWw0"  
-              title="How to Pay Your Water Bill Online"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
         </div>
       </section>
       <section id="service-banner">

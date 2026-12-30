@@ -217,6 +217,8 @@ header a:hover, footer a:hover {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 header nav a{
@@ -231,6 +233,7 @@ header nav a{
 
 #online-utility-services h2{
     margin-bottom: 1em;
+    text-align: center;
 }
 
 .service-cards{
@@ -353,15 +356,10 @@ header a:focus, footer a:focus{
     align-items: center;
 }
 
-.how-row iframe{
-    flex: 1;
-    aspect-ratio: 16/9;
-    min-width: 0;
-}
+
 .steps{
     display: flex;
     flex: 1;
-    flex-flow: column wrap;
     gap: 2em;
 }
 
@@ -375,7 +373,7 @@ header a:focus, footer a:focus{
         flex-direction: column;
     }
 
-     .how-row{
+     .steps{
         flex-direction: column;
     }
 
