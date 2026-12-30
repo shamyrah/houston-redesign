@@ -73,7 +73,7 @@ header {
     height: 80px;
     background-color: var(--color-blue-base);
     align-items: center;
-    padding: 0 24px; 
+    padding: 0 2rem; 
 }
 
 header a {
@@ -89,13 +89,7 @@ header a:hover, footer a:hover {
 
 #hero {
     background-color: var(--color-blue-light);
-    padding: 5em 3em;
-    width: 100%;
-    display: flex;
-    gap: 2em;
-    align-items: center;
-   
-  
+    padding: 5rem 2rem;
 }
 
 .hero-description{
@@ -133,6 +127,14 @@ header a:hover, footer a:hover {
 .hero-description a:hover{
     background-color: var(--color-blue-dark);
 }
+
+.hero-row{
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+   
+
 .service-card {
     display: flex;
     flex-direction: column;
@@ -142,17 +144,21 @@ header a:hover, footer a:hover {
     flex: 1;
     gap: 24px;
     border: 1px solid var(--color-gray-base);
+    transition: transform 0.2s ease;
+
 }
 
 .service-card.primary {
     background-color: var(--color-blue-light);
 }
 
-
+.service-card:hover, .service-card:focus-within{
+    transform: translateY(-4px);
+}
 
 #login {
     background-color: var(--color-gold-light);
-    padding: 2em;
+    padding: 1rem 2rem;
 }
 
 #login fieldset {
@@ -166,7 +172,7 @@ header a:hover, footer a:hover {
 .field-group{
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 4x;
 }
 
 .login-row{
@@ -187,12 +193,27 @@ header a:hover, footer a:hover {
     background-color: var(--color-white);
     padding: 12px;
     border-radius: 6px; 
+    margin-top: .25rem;
 }
 
 #login input[type="checkbox"] {
     display: inline;
     margin-bottom: 0;
 } 
+
+#login label[for="account-number"] {
+    font-weight: 400;
+    margin-bottom: 0;
+    font-size: .875rem;
+    color: var(--color-gray-base);
+}
+
+#login label[for="password"] {
+    font-weight: 400;
+    margin-bottom: 0;
+    font-size: .875rem;
+    color: var(--color-gray-base);
+}
 
 #login label[for="remember-me"] {
     margin-bottom: 0;
@@ -225,8 +246,15 @@ header a:hover, footer a:hover {
     display: flex;
     align-items: flex-start;
     gap: 16px;
-    max-width: 1200px;
-    margin: 0 auto;
+    max-width: 800px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+#login legend{
+    font-size: 1.25em;
+    font-weight: 700;
+   
 }
 
 header nav a{
@@ -235,7 +263,7 @@ header nav a{
 
 
 #online-utility-services{
-    padding: 2em;
+    padding: 2rem;
    
    
 }
@@ -254,6 +282,7 @@ header nav a{
     text-decoration: none;
     text-align: center;
     width: 100%;
+    margin-top: auto;
 }
 
 .service-cards{
@@ -282,7 +311,7 @@ header nav a{
 footer{
     
     background-color: var(--color-blue-dark);
-    padding: 48px;
+    padding: 2rem;
     color: var(--color-white);
    
 }
@@ -301,17 +330,20 @@ address a{
 }
 
 #service-banner{
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
     background-color: var(--color-gold-light);
     color: var(--color-gold-dark);
     border-left: 8px solid var(--color-gold-base);
-    padding: 1.5rem;
+    padding: 2rem;
 }
 
 #service-banner span{
     font-size: 1.5rem;
+}
+
+.banner-row{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
 }
 
 .skip-link{
@@ -364,23 +396,15 @@ header a:focus, footer a:focus{
 
 #how-it-works{
     background-color: var(--color-blue-light);
-    padding: 2em;
+    padding: 2rem;
 }
 
 #how-it-works h2{
     margin-bottom: 1.5em;
 }
 
-.how-row{
-    display: flex;
-    gap: 2em;
-    align-items: center;
-}
-
-
 .steps{
     display: flex;
-    flex: 1;
     gap: 2em;
 }
 
@@ -401,4 +425,18 @@ header a:focus, footer a:focus{
      .footer-columns{
         flex-direction: column;
     }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card:hover, .service-card:focus-within{
+    transform: none;
+    border-color: var(--color-blue-base);
+    }
+
+
+    .service-card{
+        transition: none;
+    }
+    
+    
 }
