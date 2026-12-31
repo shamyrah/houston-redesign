@@ -19,6 +19,7 @@
    --color-red-light: hsl(0, 100%, 98%);
    --color-red-dark: hsl(0, 100%, 22%);
    --color-white: hsl(0, 0%, 100%);
+   --color-hero-gradient-dark: hsl(210, 35%,86%);
 
    --font-body: "Inter", sans-serif;
    --font-heading: "Libre Franklin", sans-serif;
@@ -88,7 +89,7 @@ header a:hover, footer a:hover {
 
 
 #hero {
-    background-color: var(--color-blue-light);
+    background: linear-gradient( var(--color-hero-gradient-dark), var(--color-blue-light));
     padding: 5rem 2rem;
 }
 
@@ -222,7 +223,7 @@ header a:hover, footer a:hover {
 #login button[type="submit"] {
     background-color: var(--color-blue-base);
     color: var(--color-white);
-    padding: 1rem;
+    padding: .85rem 1rem;
     border-radius: 8px;
     width: 140px;
     border: none;
