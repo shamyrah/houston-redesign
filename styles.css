@@ -158,7 +158,7 @@ header a:hover, footer a:hover {
 }
 
 #login {
-    padding: 1rem 4rem;
+    padding: 1rem 2rem;
 }
 
 #login fieldset {
@@ -265,7 +265,7 @@ header nav a{
 
 #online-utility-services{
     padding: 2rem;
-   
+ 
    
 }
 
@@ -284,6 +284,11 @@ header nav a{
     text-align: center;
     width: 100%;
     margin-top: auto;
+}
+
+#online-utility-services a:focus, .hero-description a:focus{
+      outline: 3px solid var(--color-blue-dark);
+        outline-offset: 2px; 
 }
 
 .service-cards{
@@ -400,7 +405,7 @@ header a:focus, footer a:focus{
 }
 
 #how-it-works{
-    padding: 4rem;
+    padding: 4rem 2 rem;
 }
 
 #how-it-works h2{
@@ -457,8 +462,22 @@ header a:focus, footer a:focus{
 
      .footer-columns{
         flex-direction: column;
+     }
+    .hero-row{
+        flex-direction: column;
     }
-}
+
+    #hero h1{
+        font-size: var(--font-size-h2);
+    }
+
+    #hero img{
+        aspect-ratio: 16/9;
+        flex: none;
+        width: 100%;
+    }
+    }
+
 
 @media (prefers-reduced-motion: reduce) {
     .service-card:hover, .service-card:focus-within{
