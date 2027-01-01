@@ -103,6 +103,7 @@ header a:hover, footer a:hover {
     object-fit: cover;
     min-width: 0;
     aspect-ratio: 4/3;
+    border-radius: 12px;
 }
 
 #hero .tagline {
@@ -158,7 +159,7 @@ header a:hover, footer a:hover {
 }
 
 #login {
-    padding: 1rem 2rem;
+    padding: 2rem 2rem;
 }
 
 #login fieldset {
@@ -264,9 +265,7 @@ header nav a{
 
 
 #online-utility-services{
-    padding: 2rem;
- 
-   
+    padding: 4rem 2rem;   
 }
 
 #online-utility-services h2{
@@ -405,11 +404,12 @@ header a:focus, footer a:focus{
 }
 
 #how-it-works{
-    padding: 4rem 2 rem;
+    padding: 4rem 2rem;
 }
 
 #how-it-works h2{
     margin-bottom: 1.5em;
+    text-align: center;
 }
 
 .steps{
